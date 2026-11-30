@@ -47,12 +47,12 @@ Total: **31,680** lines of code across **50** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 2 | 1 | 1 | 0 | 2 |
-| last60d | 2026-09-30 | 1 | 9 | 2 | 1 | 0 | 9 |
-| 90d | 2026-08-31 | 1 | 15 | 2 | 1 | 0 | 16 |
-| last180d | 2026-06-02 | 1 | 34 | 2 | 4 | 0 | 42 |
-| 360d | 2025-12-04 | 4 | 122 | 3 | 22 | 7 | 187 |
-| last720d | 2024-12-09 | 19 | 324 | 3 | 42 | 10 | 1126 |
+| 30d | 2026-10-31 | 0 | 2 | 1 | 1 | 0 | 2 |
+| last60d | 2026-10-01 | 1 | 9 | 2 | 1 | 0 | 9 |
+| 90d | 2026-09-01 | 1 | 15 | 2 | 1 | 0 | 14 |
+| last180d | 2026-06-03 | 1 | 34 | 2 | 4 | 0 | 38 |
+| 360d | 2025-12-05 | 4 | 121 | 3 | 22 | 7 | 185 |
+| last720d | 2024-12-10 | 19 | 323 | 3 | 42 | 10 | 1126 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for scooter lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:49:20Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:14:41Z._
