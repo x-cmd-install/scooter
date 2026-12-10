@@ -32,27 +32,27 @@ Total: **31,680** lines of code across **50** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.10.0` (2026-10-11)
-- **Last commit**: 2026-11-23
+- **Last commit**: 2026-12-10
 - **Assets in release**: 15
 
 ## Popularity
 
-- **Stars**: 1,309 · **Forks**: 19 · **Open issues**: 75 · **Contributors**: 10
+- **Stars**: 1,309 · **Forks**: 20 · **Open issues**: 75 · **Contributors**: 10
 
 ## Totals (cumulative)
 
-- **Releases**: 23 · **Merged PRs**: 355 · **Open PRs**: 4 · **Closed issues**: 64 · **Open issues**: 11 · **Commits**: 1274
+- **Releases**: 23 · **Merged PRs**: 357 · **Open PRs**: 2 · **Closed issues**: 64 · **Open issues**: 11 · **Commits**: 1276
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 1 | 3 | 0 | 0 | 1 |
-| last60d | 2026-10-10 | 1 | 6 | 3 | 1 | 0 | 5 |
-| 90d | 2026-09-10 | 1 | 14 | 3 | 1 | 0 | 14 |
-| last180d | 2026-06-12 | 1 | 34 | 3 | 4 | 0 | 34 |
-| 360d | 2025-12-14 | 4 | 119 | 4 | 19 | 7 | 184 |
-| last720d | 2024-12-19 | 19 | 320 | 4 | 42 | 10 | 1111 |
+| 30d | 2026-11-10 | 0 | 3 | 1 | 0 | 0 | 3 |
+| last60d | 2026-10-11 | 1 | 7 | 1 | 1 | 0 | 7 |
+| 90d | 2026-09-11 | 1 | 16 | 1 | 1 | 0 | 16 |
+| last180d | 2026-06-13 | 1 | 36 | 1 | 4 | 0 | 36 |
+| 360d | 2025-12-15 | 4 | 121 | 2 | 19 | 7 | 186 |
+| last720d | 2024-12-20 | 19 | 321 | 2 | 42 | 10 | 1111 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for scooter lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:31:13Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T16:41:28Z._
