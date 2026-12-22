@@ -14,11 +14,11 @@ x install scooter
 
 ## Code insight
 
-Total: **31,680** lines of code across **50** files in the top 5 languages.
+Total: **31,834** lines of code across **50** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 31,441 | 819 | 3,498 | 37 |
+| Rust | 31,595 | 821 | 3,527 | 37 |
 | Toml | 149 | 3 | 16 | 6 |
 | Nix | 80 | 0 | 10 | 1 |
 | Json | 10 | 0 | 0 | 2 |
@@ -32,27 +32,27 @@ Total: **31,680** lines of code across **50** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.10.0` (2026-10-11)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-21
 - **Assets in release**: 15
 
 ## Popularity
 
-- **Stars**: 1,313 · **Forks**: 21 · **Open issues**: 75 · **Contributors**: 10
+- **Stars**: 1,313 · **Forks**: 21 · **Open issues**: 75 · **Contributors**: 11
 
 ## Totals (cumulative)
 
-- **Releases**: 23 · **Merged PRs**: 359 · **Open PRs**: 3 · **Closed issues**: 64 · **Open issues**: 11 · **Commits**: 1278
+- **Releases**: 23 · **Merged PRs**: 361 · **Open PRs**: 4 · **Closed issues**: 65 · **Open issues**: 10 · **Commits**: 1280
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 5 | 2 | 0 | 0 | 4 |
-| last60d | 2026-10-22 | 0 | 6 | 2 | 1 | 0 | 6 |
-| 90d | 2026-09-22 | 1 | 15 | 2 | 1 | 0 | 15 |
-| last180d | 2026-06-24 | 1 | 31 | 2 | 4 | 0 | 31 |
-| 360d | 2025-12-26 | 4 | 118 | 3 | 19 | 7 | 171 |
-| last720d | 2024-12-31 | 19 | 320 | 3 | 42 | 10 | 1101 |
+| 30d | 2026-11-22 | 0 | 7 | 3 | 0 | 0 | 6 |
+| last60d | 2026-10-23 | 0 | 8 | 3 | 1 | 0 | 8 |
+| 90d | 2026-09-23 | 1 | 17 | 3 | 1 | 0 | 17 |
+| last180d | 2026-06-25 | 1 | 32 | 3 | 4 | 0 | 33 |
+| 360d | 2025-12-27 | 4 | 120 | 4 | 20 | 6 | 173 |
+| last720d | 2025-01-01 | 19 | 322 | 4 | 43 | 9 | 1099 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for scooter lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:10:12Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:18:10Z._
