@@ -31,48 +31,48 @@ Total: **31,834** lines of code across **50** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.10.0` (2026-10-11)
-- **Last commit**: 2026-12-21
+- **Latest**: `v0.11.0` (2026-12-22)
+- **Last commit**: 2026-12-22
 - **Assets in release**: 15
 
 ## Popularity
 
-- **Stars**: 1,313 · **Forks**: 21 · **Open issues**: 75 · **Contributors**: 11
+- **Stars**: 1,315 · **Forks**: 21 · **Open issues**: 75 · **Contributors**: 11
 
 ## Totals (cumulative)
 
-- **Releases**: 23 · **Merged PRs**: 361 · **Open PRs**: 4 · **Closed issues**: 65 · **Open issues**: 10 · **Commits**: 1280
+- **Releases**: 24 · **Merged PRs**: 365 · **Open PRs**: 1 · **Closed issues**: 65 · **Open issues**: 10 · **Commits**: 1284
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 7 | 3 | 0 | 0 | 6 |
-| last60d | 2026-10-23 | 0 | 8 | 3 | 1 | 0 | 8 |
-| 90d | 2026-09-23 | 1 | 17 | 3 | 1 | 0 | 17 |
-| last180d | 2026-06-25 | 1 | 32 | 3 | 4 | 0 | 33 |
-| 360d | 2025-12-27 | 4 | 120 | 4 | 20 | 6 | 173 |
-| last720d | 2025-01-01 | 19 | 322 | 4 | 43 | 9 | 1099 |
+| 30d | 2026-11-23 | 1 | 10 | 0 | 0 | 0 | 10 |
+| last60d | 2026-10-24 | 1 | 12 | 0 | 1 | 0 | 12 |
+| 90d | 2026-09-24 | 2 | 21 | 0 | 1 | 0 | 21 |
+| last180d | 2026-06-26 | 2 | 36 | 0 | 4 | 0 | 37 |
+| 360d | 2025-12-28 | 5 | 124 | 1 | 20 | 6 | 177 |
+| last720d | 2025-01-02 | 20 | 324 | 1 | 43 | 9 | 1101 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [scooter-v0.10.0-aarch64-apple-darwin.tar.gz](https://github.com/thomasschafer/scooter/releases/download/v0.10.0/scooter-v0.10.0-aarch64-apple-darwin.tar.gz) | 3.6 MiB | `native/darwin/arm64` |
-| [scooter-v0.10.0-aarch64-apple-darwin.tar.gz.sha256](https://github.com/thomasschafer/scooter/releases/download/v0.10.0/scooter-v0.10.0-aarch64-apple-darwin.tar.gz.sha256) | 110 B | `native/darwin/arm64` |
-| [scooter-v0.10.0-aarch64-apple-darwin.tar.gz.sha512](https://github.com/thomasschafer/scooter/releases/download/v0.10.0/scooter-v0.10.0-aarch64-apple-darwin.tar.gz.sha512) | 174 B | `native/darwin/arm64` |
-| [scooter-v0.10.0-aarch64-unknown-linux-musl.tar.gz](https://github.com/thomasschafer/scooter/releases/download/v0.10.0/scooter-v0.10.0-aarch64-unknown-linux-musl.tar.gz) | 3.8 MiB | `native/linux/arm64/musl` |
-| [scooter-v0.10.0-aarch64-unknown-linux-musl.tar.gz.sha256](https://github.com/thomasschafer/scooter/releases/download/v0.10.0/scooter-v0.10.0-aarch64-unknown-linux-musl.tar.gz.sha256) | 116 B | `native/linux/arm64/musl` |
-| [scooter-v0.10.0-aarch64-unknown-linux-musl.tar.gz.sha512](https://github.com/thomasschafer/scooter/releases/download/v0.10.0/scooter-v0.10.0-aarch64-unknown-linux-musl.tar.gz.sha512) | 180 B | `native/linux/arm64/musl` |
-| [scooter-v0.10.0-x86_64-apple-darwin.tar.gz](https://github.com/thomasschafer/scooter/releases/download/v0.10.0/scooter-v0.10.0-x86_64-apple-darwin.tar.gz) | 3.8 MiB | `native/darwin/x64` |
-| [scooter-v0.10.0-x86_64-apple-darwin.tar.gz.sha256](https://github.com/thomasschafer/scooter/releases/download/v0.10.0/scooter-v0.10.0-x86_64-apple-darwin.tar.gz.sha256) | 109 B | `native/darwin/x64` |
-| [scooter-v0.10.0-x86_64-apple-darwin.tar.gz.sha512](https://github.com/thomasschafer/scooter/releases/download/v0.10.0/scooter-v0.10.0-x86_64-apple-darwin.tar.gz.sha512) | 173 B | `native/darwin/x64` |
-| [scooter-v0.10.0-x86_64-pc-windows-msvc.zip](https://github.com/thomasschafer/scooter/releases/download/v0.10.0/scooter-v0.10.0-x86_64-pc-windows-msvc.zip) | 3.5 MiB | `native/win/x64` |
-| [scooter-v0.10.0-x86_64-pc-windows-msvc.zip.sha256](https://github.com/thomasschafer/scooter/releases/download/v0.10.0/scooter-v0.10.0-x86_64-pc-windows-msvc.zip.sha256) | 110 B | `native/win/x64` |
-| [scooter-v0.10.0-x86_64-pc-windows-msvc.zip.sha512](https://github.com/thomasschafer/scooter/releases/download/v0.10.0/scooter-v0.10.0-x86_64-pc-windows-msvc.zip.sha512) | 174 B | `native/win/x64` |
-| [scooter-v0.10.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/thomasschafer/scooter/releases/download/v0.10.0/scooter-v0.10.0-x86_64-unknown-linux-musl.tar.gz) | 4.0 MiB | `native/linux/x64/musl` |
-| [scooter-v0.10.0-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/thomasschafer/scooter/releases/download/v0.10.0/scooter-v0.10.0-x86_64-unknown-linux-musl.tar.gz.sha256) | 115 B | `native/linux/x64/musl` |
-| [scooter-v0.10.0-x86_64-unknown-linux-musl.tar.gz.sha512](https://github.com/thomasschafer/scooter/releases/download/v0.10.0/scooter-v0.10.0-x86_64-unknown-linux-musl.tar.gz.sha512) | 179 B | `native/linux/x64/musl` |
+| [scooter-v0.11.0-aarch64-apple-darwin.tar.gz](https://github.com/thomasschafer/scooter/releases/download/v0.11.0/scooter-v0.11.0-aarch64-apple-darwin.tar.gz) | 3.7 MiB | `native/darwin/arm64` |
+| [scooter-v0.11.0-aarch64-apple-darwin.tar.gz.sha256](https://github.com/thomasschafer/scooter/releases/download/v0.11.0/scooter-v0.11.0-aarch64-apple-darwin.tar.gz.sha256) | 110 B | `native/darwin/arm64` |
+| [scooter-v0.11.0-aarch64-apple-darwin.tar.gz.sha512](https://github.com/thomasschafer/scooter/releases/download/v0.11.0/scooter-v0.11.0-aarch64-apple-darwin.tar.gz.sha512) | 174 B | `native/darwin/arm64` |
+| [scooter-v0.11.0-aarch64-unknown-linux-musl.tar.gz](https://github.com/thomasschafer/scooter/releases/download/v0.11.0/scooter-v0.11.0-aarch64-unknown-linux-musl.tar.gz) | 3.8 MiB | `native/linux/arm64/musl` |
+| [scooter-v0.11.0-aarch64-unknown-linux-musl.tar.gz.sha256](https://github.com/thomasschafer/scooter/releases/download/v0.11.0/scooter-v0.11.0-aarch64-unknown-linux-musl.tar.gz.sha256) | 116 B | `native/linux/arm64/musl` |
+| [scooter-v0.11.0-aarch64-unknown-linux-musl.tar.gz.sha512](https://github.com/thomasschafer/scooter/releases/download/v0.11.0/scooter-v0.11.0-aarch64-unknown-linux-musl.tar.gz.sha512) | 180 B | `native/linux/arm64/musl` |
+| [scooter-v0.11.0-x86_64-apple-darwin.tar.gz](https://github.com/thomasschafer/scooter/releases/download/v0.11.0/scooter-v0.11.0-x86_64-apple-darwin.tar.gz) | 3.8 MiB | `native/darwin/x64` |
+| [scooter-v0.11.0-x86_64-apple-darwin.tar.gz.sha256](https://github.com/thomasschafer/scooter/releases/download/v0.11.0/scooter-v0.11.0-x86_64-apple-darwin.tar.gz.sha256) | 109 B | `native/darwin/x64` |
+| [scooter-v0.11.0-x86_64-apple-darwin.tar.gz.sha512](https://github.com/thomasschafer/scooter/releases/download/v0.11.0/scooter-v0.11.0-x86_64-apple-darwin.tar.gz.sha512) | 173 B | `native/darwin/x64` |
+| [scooter-v0.11.0-x86_64-pc-windows-msvc.zip](https://github.com/thomasschafer/scooter/releases/download/v0.11.0/scooter-v0.11.0-x86_64-pc-windows-msvc.zip) | 3.6 MiB | `native/win/x64` |
+| [scooter-v0.11.0-x86_64-pc-windows-msvc.zip.sha256](https://github.com/thomasschafer/scooter/releases/download/v0.11.0/scooter-v0.11.0-x86_64-pc-windows-msvc.zip.sha256) | 110 B | `native/win/x64` |
+| [scooter-v0.11.0-x86_64-pc-windows-msvc.zip.sha512](https://github.com/thomasschafer/scooter/releases/download/v0.11.0/scooter-v0.11.0-x86_64-pc-windows-msvc.zip.sha512) | 174 B | `native/win/x64` |
+| [scooter-v0.11.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/thomasschafer/scooter/releases/download/v0.11.0/scooter-v0.11.0-x86_64-unknown-linux-musl.tar.gz) | 4.0 MiB | `native/linux/x64/musl` |
+| [scooter-v0.11.0-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/thomasschafer/scooter/releases/download/v0.11.0/scooter-v0.11.0-x86_64-unknown-linux-musl.tar.gz.sha256) | 115 B | `native/linux/x64/musl` |
+| [scooter-v0.11.0-x86_64-unknown-linux-musl.tar.gz.sha512](https://github.com/thomasschafer/scooter/releases/download/v0.11.0/scooter-v0.11.0-x86_64-unknown-linux-musl.tar.gz.sha512) | 179 B | `native/linux/x64/musl` |
 
 ## Improve this data
 
@@ -83,4 +83,4 @@ Install metadata for scooter lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:18:10Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:29:36Z._
