@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 3827944,
       "digest": "sha256:f9767c3f87cb2bd8eba52ca79803e0c961480ad84df21fdec7ec109f2ce1af8c",
-      "download_count": 26,
+      "download_count": 29,
       "created_at": "2026-12-22T16:03:53Z",
       "updated_at": "2026-12-22T16:03:54Z",
       "browser_download_url": "https://github.com/thomasschafer/scooter/releases/download/v0.11.0/scooter-v0.11.0-aarch64-apple-darwin.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 110,
       "digest": "sha256:0b25568774a61a5cf0fd6aabd653f19aa043f2461d621084971cef4ce9d3d691",
-      "download_count": 10,
+      "download_count": 12,
       "created_at": "2026-12-22T16:03:56Z",
       "updated_at": "2026-12-22T16:03:56Z",
       "browser_download_url": "https://github.com/thomasschafer/scooter/releases/download/v0.11.0/scooter-v0.11.0-aarch64-apple-darwin.tar.gz.sha256"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 174,
       "digest": "sha256:525dc43cb0d2c2e71762dcb804c6e55f624ab8e9c22a9aa22fc9024633ee5270",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-22T16:03:58Z",
       "updated_at": "2026-12-22T16:03:58Z",
       "browser_download_url": "https://github.com/thomasschafer/scooter/releases/download/v0.11.0/scooter-v0.11.0-aarch64-apple-darwin.tar.gz.sha512"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 4024083,
       "digest": "sha256:0551256902b407da9bfc8b95f3e21e17ba91b2e8d32a6eaa119bd55b91a50670",
-      "download_count": 27,
+      "download_count": 29,
       "created_at": "2026-12-22T16:03:59Z",
       "updated_at": "2026-12-22T16:04:01Z",
       "browser_download_url": "https://github.com/thomasschafer/scooter/releases/download/v0.11.0/scooter-v0.11.0-aarch64-unknown-linux-musl.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 116,
       "digest": "sha256:03428c88ec1c3c2e85533f1583d0439662bb9e99b93a66b57637e52d3da75fbb",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-22T16:04:02Z",
       "updated_at": "2026-12-22T16:04:02Z",
       "browser_download_url": "https://github.com/thomasschafer/scooter/releases/download/v0.11.0/scooter-v0.11.0-aarch64-unknown-linux-musl.tar.gz.sha256"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 3975893,
       "digest": "sha256:bd1fe89fe8899c64eecf461992186501a0f2a016ea057a5f3869676a727978a1",
-      "download_count": 15,
+      "download_count": 17,
       "created_at": "2026-12-22T16:04:07Z",
       "updated_at": "2026-12-22T16:04:08Z",
       "browser_download_url": "https://github.com/thomasschafer/scooter/releases/download/v0.11.0/scooter-v0.11.0-x86_64-apple-darwin.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 109,
       "digest": "sha256:128b01fba500df8910879d9ee14fdb55dd4519552d599ddb0ef75c480f389a60",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-22T16:04:09Z",
       "updated_at": "2026-12-22T16:04:09Z",
       "browser_download_url": "https://github.com/thomasschafer/scooter/releases/download/v0.11.0/scooter-v0.11.0-x86_64-apple-darwin.tar.gz.sha256"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 3750168,
       "digest": "sha256:5a7b72c334cf25eed820dc74a03908a63b66b2622d17d7b8557125b17fa463db",
-      "download_count": 111,
+      "download_count": 150,
       "created_at": "2026-12-22T16:04:13Z",
       "updated_at": "2026-12-22T16:04:14Z",
       "browser_download_url": "https://github.com/thomasschafer/scooter/releases/download/v0.11.0/scooter-v0.11.0-x86_64-pc-windows-msvc.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 110,
       "digest": "sha256:a007ad81a15e535ad4082c6650352e221e4b1644a46f45f9b2b35958cc38a358",
-      "download_count": 27,
+      "download_count": 28,
       "created_at": "2026-12-22T16:04:16Z",
       "updated_at": "2026-12-22T16:04:16Z",
       "browser_download_url": "https://github.com/thomasschafer/scooter/releases/download/v0.11.0/scooter-v0.11.0-x86_64-pc-windows-msvc.zip.sha256"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 4192561,
       "digest": "sha256:b4001d82a58a54e4f9dfd91581a50010cf3a69c393334ca71f675d57fce03d44",
-      "download_count": 148,
+      "download_count": 216,
       "created_at": "2026-12-22T16:04:20Z",
       "updated_at": "2026-12-22T16:04:21Z",
       "browser_download_url": "https://github.com/thomasschafer/scooter/releases/download/v0.11.0/scooter-v0.11.0-x86_64-unknown-linux-musl.tar.gz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 115,
       "digest": "sha256:17a45a0ef06c7d62ffa3b84b61443ddf7408b67c62b944719bc645facd989d20",
-      "download_count": 8,
+      "download_count": 12,
       "created_at": "2026-12-22T16:04:22Z",
       "updated_at": "2026-12-22T16:04:22Z",
       "browser_download_url": "https://github.com/thomasschafer/scooter/releases/download/v0.11.0/scooter-v0.11.0-x86_64-unknown-linux-musl.tar.gz.sha256"
