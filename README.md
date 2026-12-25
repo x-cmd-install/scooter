@@ -47,12 +47,12 @@ Total: **31,834** lines of code across **50** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 10 | 0 | 0 | 0 | 10 |
-| last60d | 2026-10-25 | 1 | 12 | 0 | 1 | 0 | 12 |
-| 90d | 2026-09-25 | 2 | 21 | 0 | 1 | 0 | 21 |
-| last180d | 2026-06-27 | 2 | 36 | 0 | 4 | 0 | 37 |
-| 360d | 2025-12-29 | 5 | 121 | 1 | 20 | 6 | 177 |
-| last720d | 2025-01-03 | 20 | 324 | 1 | 43 | 9 | 1099 |
+| 30d | 2026-11-25 | 1 | 10 | 0 | 0 | 0 | 10 |
+| last60d | 2026-10-26 | 1 | 12 | 0 | 1 | 0 | 12 |
+| 90d | 2026-09-26 | 2 | 19 | 0 | 1 | 0 | 21 |
+| last180d | 2026-06-28 | 2 | 36 | 0 | 4 | 0 | 37 |
+| 360d | 2025-12-30 | 5 | 121 | 1 | 20 | 6 | 177 |
+| last720d | 2025-01-04 | 20 | 324 | 1 | 43 | 9 | 1099 |
 
 ## Release assets
 
@@ -74,6 +74,16 @@ Total: **31,834** lines of code across **50** files in the top 5 languages.
 | [scooter-v0.11.0-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/thomasschafer/scooter/releases/download/v0.11.0/scooter-v0.11.0-x86_64-unknown-linux-musl.tar.gz.sha256) | 115 B | `native/linux/x64/musl` |
 | [scooter-v0.11.0-x86_64-unknown-linux-musl.tar.gz.sha512](https://github.com/thomasschafer/scooter/releases/download/v0.11.0/scooter-v0.11.0-x86_64-unknown-linux-musl.tar.gz.sha512) | 179 B | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **30** distros on [repology.org](https://repology.org/project/scooter). **3** are ✅ on the latest upstream release, **22** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.11.0` | ✅ latest |
+| Nix unstable | `0.10.0` | ⚠️ outdated |
+| Alpine edge | `0.9.1` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for scooter lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `scooter` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -83,4 +93,4 @@ Install metadata for scooter lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:31:11Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:38:09Z._
