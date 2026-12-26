@@ -37,6 +37,18 @@
     - matthias@ahouansou.cz
   licenses:
     - MIT
+- repo: pkgsrc_2026_3
+  srcname: textproc/scooter
+  binname: scooter
+  visiblename: textproc/scooter
+  version: 0.9.1
+  origversion: null
+  status: outdated
+  summary: Interactive find and replace in the terminal
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - textproc
 - repo: alpine_3_24
   subrepo: community
   srcname: scooter
@@ -201,18 +213,6 @@
   origversion: null
   status: rolling
   summary: Interactive find and replace in the terminal
-- repo: vaur
-  srcname: scooter-git
-  binname: scooter-git
-  visiblename: scooter-git
-  version: 0.5.0.r38.3fc8053
-  origversion: 0.5.0.r38.3fc8053-1
-  status: rolling
-  summary: An interactive find and replace in the terminal
-  maintainers:
-    - ralphptorres@aur
-  licenses:
-    - MIT
 - repo: liguros_develop
   srcname: app-misc/scooter
   visiblename: app-misc/scooter
@@ -293,27 +293,15 @@
 - repo: nix_unstable
   srcname: scooter
   visiblename: scooter
-  version: 0.10.0
+  version: 0.11.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Interactive find and replace in the terminal
   maintainers:
     - nixpkgs@felixzieger.de
   licenses:
     - MIT
 - repo: pkgsrc_2026_2
-  srcname: textproc/scooter
-  binname: scooter
-  visiblename: textproc/scooter
-  version: 0.9.1
-  origversion: null
-  status: outdated
-  summary: Interactive find and replace in the terminal
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - textproc
-- repo: pkgsrc_2026_3
   srcname: textproc/scooter
   binname: scooter
   visiblename: textproc/scooter
@@ -362,11 +350,23 @@
   srcname: scooter-bin
   binname: scooter-bin
   visiblename: scooter-bin
-  version: 0.10.0
-  origversion: 0.10.0-1
-  status: outdated
+  version: 0.11.0
+  origversion: 0.11.0-1
+  status: newest
   summary: An interactive find and replace in the terminal
   maintainers:
     - dominiquini@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: scooter-git
+  binname: scooter-git
+  visiblename: scooter-git
+  version: 0.5.0.r38.3fc8053
+  origversion: 0.5.0.r38.3fc8053-1
+  status: rolling
+  summary: An interactive find and replace in the terminal
+  maintainers:
+    - ralphptorres@aur
   licenses:
     - MIT
