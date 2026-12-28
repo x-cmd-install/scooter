@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 3827944,
       "digest": "sha256:f9767c3f87cb2bd8eba52ca79803e0c961480ad84df21fdec7ec109f2ce1af8c",
-      "download_count": 36,
+      "download_count": 39,
       "created_at": "2026-12-22T16:03:53Z",
       "updated_at": "2026-12-22T16:03:54Z",
       "browser_download_url": "https://github.com/thomasschafer/scooter/releases/download/v0.11.0/scooter-v0.11.0-aarch64-apple-darwin.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 4024083,
       "digest": "sha256:0551256902b407da9bfc8b95f3e21e17ba91b2e8d32a6eaa119bd55b91a50670",
-      "download_count": 39,
+      "download_count": 46,
       "created_at": "2026-12-22T16:03:59Z",
       "updated_at": "2026-12-22T16:04:01Z",
       "browser_download_url": "https://github.com/thomasschafer/scooter/releases/download/v0.11.0/scooter-v0.11.0-aarch64-unknown-linux-musl.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 3750168,
       "digest": "sha256:5a7b72c334cf25eed820dc74a03908a63b66b2622d17d7b8557125b17fa463db",
-      "download_count": 222,
+      "download_count": 258,
       "created_at": "2026-12-22T16:04:13Z",
       "updated_at": "2026-12-22T16:04:14Z",
       "browser_download_url": "https://github.com/thomasschafer/scooter/releases/download/v0.11.0/scooter-v0.11.0-x86_64-pc-windows-msvc.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 110,
       "digest": "sha256:a007ad81a15e535ad4082c6650352e221e4b1644a46f45f9b2b35958cc38a358",
-      "download_count": 28,
+      "download_count": 30,
       "created_at": "2026-12-22T16:04:16Z",
       "updated_at": "2026-12-22T16:04:16Z",
       "browser_download_url": "https://github.com/thomasschafer/scooter/releases/download/v0.11.0/scooter-v0.11.0-x86_64-pc-windows-msvc.zip.sha256"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 4192561,
       "digest": "sha256:b4001d82a58a54e4f9dfd91581a50010cf3a69c393334ca71f675d57fce03d44",
-      "download_count": 361,
+      "download_count": 443,
       "created_at": "2026-12-22T16:04:20Z",
       "updated_at": "2026-12-22T16:04:21Z",
       "browser_download_url": "https://github.com/thomasschafer/scooter/releases/download/v0.11.0/scooter-v0.11.0-x86_64-unknown-linux-musl.tar.gz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 115,
       "digest": "sha256:17a45a0ef06c7d62ffa3b84b61443ddf7408b67c62b944719bc645facd989d20",
-      "download_count": 13,
+      "download_count": 16,
       "created_at": "2026-12-22T16:04:22Z",
       "updated_at": "2026-12-22T16:04:22Z",
       "browser_download_url": "https://github.com/thomasschafer/scooter/releases/download/v0.11.0/scooter-v0.11.0-x86_64-unknown-linux-musl.tar.gz.sha256"
@@ -580,5 +580,17 @@
   "tarball_url": "https://api.github.com/repos/thomasschafer/scooter/tarball/v0.11.0",
   "zipball_url": "https://api.github.com/repos/thomasschafer/scooter/zipball/v0.11.0",
   "body": "## New features:\n* Add `--no-ignore` flag and `alt-i` keybinding to include ignored files by @Boulea7 and @thomasschafer in https://github.com/thomasschafer/scooter/pull/471\n  * Note: if you have already bound `alt-i` to another action directly under `[keys.search]`, you will need to rebind either that or `toggle_ignored_files`\n\n## Bug fixes:\n* Fix various edge cases when using `--advanced-regex`, including with inline flags, backreferences and lookbehinds, by updating fancy-regex in https://github.com/thomasschafer/scooter/pull/466\n\n## Other changes:\n* Update rand to fix a low-severity security advisory by @thomasschafer in https://github.com/thomasschafer/scooter/pull/469\n* Bump various deps\n\n## New Contributors\n* @Boulea7 made their first contribution in https://github.com/thomasschafer/scooter/pull/471\n\n**Full Changelog**: https://github.com/thomasschafer/scooter/compare/v0.10.0...v0.11.0\n",
+  "reactions": {
+    "url": "https://api.github.com/repos/thomasschafer/scooter/releases/493023476/reactions",
+    "total_count": 1,
+    "+1": 1,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+  },
   "mentions_count": 2
 }
